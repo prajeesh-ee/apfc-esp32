@@ -14,8 +14,10 @@ capacitor steps and an OLED display.
 - Function generator (500-1000 Hz)
 
 ## Status
-Demo working successfully. The power factor values (0.56, 0.65, 0.78, deviating from calculations under assumptions of ideal conditions).
+Demo working successfully. The power factor values (0.56, 0.65, 0.78) deviate from calculations under ideal conditions.
 The sketch measures power factor and switches capacitors.
 
 ## Photos
-![Breadboard](breadboard.jpg)
+<img width="717" height="387" alt="image" src="https://github.com/user-attachments/assets/ee5961cc-93c7-490b-8520-00edd1f61cc6" />
+
+
